@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- **Plate added**: `docs/drawings/plate.svg` draws the simulator's main parts on one page in the manner of an antique patent drawing, with a numbered key in `docs/drawings/README.md` and a link from `README.md`; the "keep the drawings current" rule was added to every agent instruction file (Engineering Constitution 1.57.0, ADR-0008).
 - **Demo page published**: `.github/workflows/demo-pages.yml` publishes `demo.html` (and nothing else from the repository) to GitHub Pages at https://esanacore.github.io/istqb-quiz-simulator/ whenever the page changes; the README links the live copy.
 - Added Engineering Constitution integration through the `constitution/` submodule.
 - Added repository-level `TODO.md`, `CHANGELOG.md`, `CLAUDE.md`, `COPILOT_INSTRUCTIONS.md`, and `docs/adr/`.

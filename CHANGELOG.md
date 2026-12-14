@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- **Guides filled in**: `docs/SETUP.md`, `docs/COMMAND_REFERENCE.md`, `docs/OPERATIONS.md`, `docs/TROUBLESHOOTING.md` and `docs/ARCHITECTURE.md` describe this project instead of carrying the template text. `docs/TEST_PLAN.md` points to the root test plan, and `docs/SESSION_PLAN.md` is added.
 - **Plate added**: `docs/drawings/plate.svg` draws the simulator's main parts on one page in the manner of an antique patent drawing, with a numbered key in `docs/drawings/README.md` and a link from `README.md`; the "keep the drawings current" rule was added to every agent instruction file (Engineering Constitution 1.57.0, ADR-0008).
 - **Demo page published**: `.github/workflows/demo-pages.yml` publishes `demo.html` (and nothing else from the repository) to GitHub Pages at https://esanacore.github.io/istqb-quiz-simulator/ whenever the page changes; the README links the live copy.
 - Added Engineering Constitution integration through the `constitution/` submodule.
